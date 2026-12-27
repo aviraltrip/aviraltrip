@@ -1,4 +1,4 @@
-## Full-Stack Dev · GenAI · Open Source
+## Full-Stack Dev · Agentic AI · Open Source
 
 **2× Startup Intern · 2× Hack Winner**
 
